@@ -19,14 +19,24 @@ An Introduction to Data Analytics final project examining player habits, in-game
 ## Repository Structure
 ```text
 ├── data/
-│   ├── raw/
-│   │   └── online_gaming_behavior_dataset.csv
-│   └── processed/
-│       └── cleaned_gaming_data.csv
+│   ├── gaming_cleaned.csv
+│   └── online_gaming_behavior_dataset.csv
+├── figures/
+│   └── boxplots_numeric.png
+│   └── confusion_matrices.png
+│   └──correlation_heatmap.png
+│   └──engagement_distribution.png
+│   └──feature_importances.png
+│   └──histograms_numeric.png
+│   └──playtime_by_genre.png
+│   └──purchase_rate_by_engagement.png
+│   └──qqplots_playtime_by_genre.png
+│   └──scatterplot_result.png
+│   └──sessions_duration_by_engagement.png
 ├── notebooks/
-│   ├── 01_cleaning_and_eda.ipynb
-│   └── 02_analysis_and_modeling.ipynb
-├── images/
-│   └── (exported charts used in presentation)
+│   ├── 01_cleaning_eda.ipynb
+│   └── 02_statistical_tests.ipynb
+│   └── 03_prediction_model.ipynb
+├── .gitignore
 ├── README.md
 └── requirements.txt
